@@ -1,4 +1,4 @@
 # HomeMad-Badusb
 
-* [Preparation]{Preparation.md}
+* [Preparation](Preparation.md)
 * 
